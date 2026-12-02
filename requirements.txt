@@ -1,0 +1,14 @@
+# --- Indispensables
+PyPDF2
+pandas
+flask
+openpyxl        # export Excel
+requests        # OpenAlex pour compléter les métadonnées manquantes
+# --- Recommandés (le code fonctionne sans, chaque brique est optionnelle)
+pypdf           # meilleur moteur de texte quand PyPDF2 colle des mots
+wordninja       # re-segmentation des mots collés
+pymupdf         # titre par taille de police, rendu des pages pour l'OCR
+spacy           # + : python -m spacy download en_core_web_sm  (organisations, pays)
+nltk            # phrases / termes fréquents
+pytesseract     # OCR (nécessite aussi le programme Tesseract)
+pillow
